@@ -1,6 +1,6 @@
 # FazJammer ESP32 - BLE(Bluetooth) & Wi-Fi Jammer
 
-This project is a port of <a href="https://github.com/system-linux/FazJammer">FazJammer</a> for the ESP32.
+This project is a port of <a href="https://github.com/system-linux/FazJammer" target="_blank">FazJammer (ESP8266)</a> for the ESP32.
 
 This project aims to develop a jammer using ESP32 to interfere with BLE and Wi-Fi networks. The project utilizes the RF24 library to generate interference in the 2.4 GHz bands and provides user feedback via an OLED display.
 
